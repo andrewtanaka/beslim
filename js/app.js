@@ -1041,7 +1041,7 @@ async function renderLessons(){
   grid.innerHTML = "";
   CONTENT[lang].lessons.forEach((lesson, idx)=>{
     const card = document.createElement("button");
-    card.className = "lesson-card" + (lesson.url ? " lesson-card-link" : "");
+    card.className = "lesson-card" + (lesson.url ? " lesson-card-link" : "") + (lesson.light ? " lesson-card-light" : "");
     const metaHtml = !lesson.free
       ? `<div class="lesson-meta"><span class="lesson-lock">${t("lessons.locked")}</span></div>`
       : "";
@@ -1347,6 +1347,19 @@ function initProgressHandlers(){
 /* ============================================================
    Tabs / navigation
    ============================================================ */
+const LESSONS_BADGE_KEY = "beslim_lessons_badge_seen";
+function initLessonsBadge(){
+  let seen = false;
+  try{ seen = localStorage.getItem(LESSONS_BADGE_KEY) === "1"; }catch(_){}
+  const b = document.getElementById("lessonsBadge");
+  if(b) b.hidden = seen;
+}
+function dismissLessonsBadge(){
+  try{ localStorage.setItem(LESSONS_BADGE_KEY, "1"); }catch(_){}
+  const b = document.getElementById("lessonsBadge");
+  if(b) b.hidden = true;
+}
+
 function switchTab(tabName){
   document.querySelectorAll(".tab-pane").forEach(p=>{
     p.hidden = p.id !== "tab-"+tabName;
@@ -1358,6 +1371,7 @@ function switchTab(tabName){
     el.hidden = el.getAttribute("data-tab-visible") !== tabName;
   });
   document.getElementById("tabContent").scrollTop = 0;
+  if(tabName === "lessons") dismissLessonsBadge();
 
   if(tabName === "home") renderHome();
   if(tabName === "plan") renderPlan();
@@ -1367,6 +1381,7 @@ function switchTab(tabName){
 }
 
 function initNavHandlers(){
+  initLessonsBadge();
   document.getElementById("bottomNav").addEventListener("click", e=>{
     const btn = e.target.closest(".nav-btn");
     if(!btn) return;

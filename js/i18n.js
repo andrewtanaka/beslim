@@ -417,7 +417,7 @@ const CONTENT = {
       { title:"The 5 mistakes that prevent weight loss", duration:"", free:true, key:"five-mistakes", videoFile:"assets/videos/lesson4-5-mistakes.mp4", cover:"assets/lessons/lesson4.jpg", desc:"Avoid these five common mistakes holding you back." },
       { title:"Morning ritual to activate slimming", duration:"", free:true, key:"morning-ritual", videoFile:"assets/videos/lesson5-morning-ritual.mp4", cover:"assets/lessons/lesson5.jpg", desc:"A short morning ritual to kickstart your metabolism." },
       { title:"Real stories of women who have lost weight", duration:"", free:true, key:"real-stories", videoFile:"assets/videos/lesson6-real-stories.mp4", cover:"assets/lessons/lesson6.jpg", desc:"Real, relatable stories for extra motivation." },
-      { title:"Access to the doctor", duration:"", free:true, url:"https://checkout.kashpay.com/checkout/checkout-1789241582275?src=AULA", cover:"assets/lessons/doctor.jpg", desc:"Get access to the doctor." }
+      { title:"Access to the doctor", duration:"", free:true, light:true, url:"https://checkout.kashpay.com/checkout/checkout-1789241582275?src=AULA", cover:"assets/lessons/doctor.jpg", desc:"Get access to the doctor." }
     ],
     products: [
       { cover:"assets/shop/banner1.jpg", name:"SUPER ACCELERATE 10X", price:"$97", desc:"Accelerate your results 10X in a practical and powerful way + access to the doctor.", checkoutUrl:"https://checkout.kashpay.com/checkout/checkout-1789241582275?src=APP" },
@@ -524,7 +524,7 @@ const CONTENT = {
       { title:"Los 5 errores que impiden bajar de peso", duration:"", free:true, key:"five-mistakes", videoFile:"assets/videos/lesson4-5-mistakes.mp4", cover:"assets/lessons/lesson4.jpg", desc:"Evita estos cinco errores comunes que te frenan." },
       { title:"Ritual matutino para activar tu metabolismo", duration:"", free:true, key:"morning-ritual", videoFile:"assets/videos/lesson5-morning-ritual.mp4", cover:"assets/lessons/lesson5.jpg", desc:"Un breve ritual matutino para activar tu metabolismo." },
       { title:"Historias reales de mujeres que bajaron de peso", duration:"", free:true, key:"real-stories", videoFile:"assets/videos/lesson6-real-stories.mp4", cover:"assets/lessons/lesson6.jpg", desc:"Historias reales y cercanas para motivarte." },
-      { title:"Acceso al médico", duration:"", free:true, url:"https://checkout.kashpay.com/checkout/checkout-1789241582275?src=AULA", cover:"assets/lessons/doctor.jpg", desc:"Obtén acceso al médico." }
+      { title:"Acceso al médico", duration:"", free:true, light:true, url:"https://checkout.kashpay.com/checkout/checkout-1789241582275?src=AULA", cover:"assets/lessons/doctor.jpg", desc:"Obtén acceso al médico." }
     ],
     products: [
       { cover:"assets/shop/banner1.jpg", name:"SUPER ACCELERATE 10X", price:"$97", desc:"Acelera tus resultados 10 veces de forma práctica y poderosa + acceso al médico.", checkoutUrl:"https://checkout.kashpay.com/checkout/checkout-1789241582275?src=APP" },
