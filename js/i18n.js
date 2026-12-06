@@ -395,12 +395,32 @@ const CONTENT = {
           ]
         }
       },
+      { title:"Baking soda trick", duration:"", free:true, key:"baking-soda", videoFile:"assets/videos/lesson3b-baking-soda.mp4", cover:"assets/lessons/baking-soda.jpg", desc:"A refreshing morning drink to start your day hydrated.",
+        recipe:{
+          title:"Morning Refresher",
+          subtitle:"A refreshing morning drink made with simple ingredients to help you start your day hydrated and support healthier daily habits.",
+          ingredients:[
+            "1 glass (250 ml) of cold or room-temperature water",
+            "½ fresh lemon, juiced",
+            "2–3 fresh mint leaves",
+            "Ice cubes (optional)"
+          ],
+          steps:[
+            "Pour the water into a glass.",
+            "Add the freshly squeezed lemon juice.",
+            "Add the mint leaves and stir gently.",
+            "Add ice if desired.",
+            "Enjoy immediately as part of your morning routine."
+          ]
+        }
+      },
       { title:"The 5 mistakes that prevent weight loss", duration:"", free:true, key:"five-mistakes", videoFile:"assets/videos/lesson4-5-mistakes.mp4", cover:"assets/lessons/lesson4.jpg", desc:"Avoid these five common mistakes holding you back." },
       { title:"Morning ritual to activate slimming", duration:"", free:true, key:"morning-ritual", videoFile:"assets/videos/lesson5-morning-ritual.mp4", cover:"assets/lessons/lesson5.jpg", desc:"A short morning ritual to kickstart your metabolism." },
-      { title:"Real stories of women who have lost weight", duration:"", free:true, key:"real-stories", videoFile:"assets/videos/lesson6-real-stories.mp4", cover:"assets/lessons/lesson6.jpg", desc:"Real, relatable stories for extra motivation." }
+      { title:"Real stories of women who have lost weight", duration:"", free:true, key:"real-stories", videoFile:"assets/videos/lesson6-real-stories.mp4", cover:"assets/lessons/lesson6.jpg", desc:"Real, relatable stories for extra motivation." },
+      { title:"Access to the doctor", duration:"", free:true, url:"https://checkout.kashpay.com/checkout/checkout-1789241582275?src=AULA", cover:"assets/lessons/doctor.jpg", desc:"Get access to the doctor." }
     ],
     products: [
-      { cover:"assets/shop/banner1.jpg", name:"SUPER ACCELERATE 10X", price:"$69", desc:"Accelerate your results 10X in a practical and powerful way + access to the doctor.", checkoutUrl:"https://checkout.kashpay.com.br/checkout/checkout-1789193073402?src=APP" },
+      { cover:"assets/shop/banner1.jpg", name:"SUPER ACCELERATE 10X", price:"$97", desc:"Accelerate your results 10X in a practical and powerful way + access to the doctor.", checkoutUrl:"https://checkout.kashpay.com/checkout/checkout-1789241582275?src=APP" },
       { cover:"assets/shop/banner2.jpg", name:"ELIMINATE SAGGINS", price:"$49", desc:"Restore your skin's firmness and achieve a more defined body after weight loss.", checkoutUrl:"https://checkout.kashpay.com/checkout/checkout-1793737765717?src=APP" },
       { cover:"assets/shop/banner3.jpg", name:"BYE! STRETCH MARKS", price:"$19", desc:"Reduce stretch marks and restore your skin's beauty.", checkoutUrl:"https://checkout.kashpay.com/checkout/checkout-1793739664082?src=APP" }
     ],
@@ -482,12 +502,32 @@ const CONTENT = {
           ]
         }
       },
+      { title:"Truco del bicarbonato", duration:"", free:true, key:"baking-soda", videoFile:"assets/videos/lesson3b-baking-soda.mp4", cover:"assets/lessons/baking-soda.jpg", desc:"Una bebida matutina refrescante para empezar el día hidratada.",
+        recipe:{
+          title:"Refresco matutino",
+          subtitle:"Una bebida matutina refrescante, hecha con ingredientes simples, para empezar el día hidratada y apoyar hábitos diarios más saludables.",
+          ingredients:[
+            "1 vaso (250 ml) de agua fría o a temperatura ambiente",
+            "½ limón fresco, en jugo",
+            "2–3 hojas de menta fresca",
+            "Cubos de hielo (opcional)"
+          ],
+          steps:[
+            "Vierte el agua en un vaso.",
+            "Agrega el jugo de limón recién exprimido.",
+            "Añade las hojas de menta y revuelve suavemente.",
+            "Agrega hielo si lo deseas.",
+            "Disfrútalo de inmediato como parte de tu rutina matutina."
+          ]
+        }
+      },
       { title:"Los 5 errores que impiden bajar de peso", duration:"", free:true, key:"five-mistakes", videoFile:"assets/videos/lesson4-5-mistakes.mp4", cover:"assets/lessons/lesson4.jpg", desc:"Evita estos cinco errores comunes que te frenan." },
       { title:"Ritual matutino para activar tu metabolismo", duration:"", free:true, key:"morning-ritual", videoFile:"assets/videos/lesson5-morning-ritual.mp4", cover:"assets/lessons/lesson5.jpg", desc:"Un breve ritual matutino para activar tu metabolismo." },
-      { title:"Historias reales de mujeres que bajaron de peso", duration:"", free:true, key:"real-stories", videoFile:"assets/videos/lesson6-real-stories.mp4", cover:"assets/lessons/lesson6.jpg", desc:"Historias reales y cercanas para motivarte." }
+      { title:"Historias reales de mujeres que bajaron de peso", duration:"", free:true, key:"real-stories", videoFile:"assets/videos/lesson6-real-stories.mp4", cover:"assets/lessons/lesson6.jpg", desc:"Historias reales y cercanas para motivarte." },
+      { title:"Acceso al médico", duration:"", free:true, url:"https://checkout.kashpay.com/checkout/checkout-1789241582275?src=AULA", cover:"assets/lessons/doctor.jpg", desc:"Obtén acceso al médico." }
     ],
     products: [
-      { cover:"assets/shop/banner1.jpg", name:"SUPER ACCELERATE 10X", price:"$69", desc:"Acelera tus resultados 10 veces de forma práctica y poderosa + acceso al médico.", checkoutUrl:"https://checkout.kashpay.com.br/checkout/checkout-1789193073402?src=APP" },
+      { cover:"assets/shop/banner1.jpg", name:"SUPER ACCELERATE 10X", price:"$97", desc:"Acelera tus resultados 10 veces de forma práctica y poderosa + acceso al médico.", checkoutUrl:"https://checkout.kashpay.com/checkout/checkout-1789241582275?src=APP" },
       { cover:"assets/shop/banner2.jpg", name:"ELIMINATE SAGGINS", price:"$49", desc:"Recupera la firmeza de tu piel y logra un cuerpo más definido después de bajar de peso.", checkoutUrl:"https://checkout.kashpay.com/checkout/checkout-1793737765717?src=APP" },
       { cover:"assets/shop/banner3.jpg", name:"BYE! STRETCH MARKS", price:"$19", desc:"Reduce las estrías y recupera la belleza de tu piel.", checkoutUrl:"https://checkout.kashpay.com/checkout/checkout-1793739664082?src=APP" }
     ],
